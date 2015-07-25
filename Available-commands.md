@@ -31,7 +31,7 @@ The source alias is the source to search. It can be any of the normal alias loca
 
 This command prints the items in a color-coded ASCII-art table.
 
-## reset` command
+## `reset` command
 ** TODO **
 
 ## `move-marks` command
