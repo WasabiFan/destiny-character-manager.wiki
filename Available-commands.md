@@ -6,7 +6,7 @@ We use aliases to describe the various containers that items can be in: the vaul
 ### Filters
 See the wiki page on [Filters](filters) for more information.
 
-## Mark command
+## `mark` command
 The `mark` command lets you designate the items that you want to keep with you when switching characters. This is the core concept of this program: you tell it the items that you want _once_, and you can automagically transfer them anywhere at any time. As you mark items, we automatically save them to our config file so that they persist after restarting the app.
 
 The syntax of the `mark` command is as follows:
@@ -17,10 +17,10 @@ The syntax of the `mark` command is as follows:
 
 The source alias describes the place where the items you are looking for reside now (as described above), and the filter (also linked to above) filters the items in that location before marking them.
 
-## Unmark command (aliased to "umark")
+## `unmark` command (aliased to `umark`)
 The opposite of the `mark` command. Takes only a single argument, the filter, and unmarks all currently marked items that fit the filter.
 
-## List command
+## `list` command
 Prints a list of items that fit the given conditions with basic info about each. Basic syntax:
 
 ```
@@ -31,17 +31,17 @@ The source alias is the source to search. It can be any of the normal alias loca
 
 This command prints the items in a color-coded ASCII-art table.
 
-## Reset command
+## reset` command
 ** TODO **
 
-## Move-marks command
+## `move-marks` command
 ** TODO **
 
-## Calc-glimmer command
+## `calc-glimmer` command
 ** TODO **
 
-## Update-state
-** TODO **
+## `update-state` command
+Pulls new information from the server. We operate based on local state and update it when we send a request to the server, so **make sure to run this command if you manually move or equip items after starting the app**!
 
 ## Configuration
 See the [Configuration](configuration) page.
