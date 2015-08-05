@@ -3,6 +3,8 @@ Our app connects to the Destiny services using API endpoints that were reverse-e
 
 The HTML endpoints serve pre-rendered HTML that we parse for our framework. Although we do have to load and parse this HTML (using [Cheerio](https://github.com/cheeriojs/cheerio)), everything is in plain HTML from the start so we don't have to load a whole DOM, so it's fairly efficient. The largest bottleneck in our system is Bungie's throttling limits, but those are only momentary (no more that one request per second, as far as we can tell) so they don't present a problem. When we are throttled by their service, we wait a few hundred milliseconds and retry. 
 
+We currently use the HTML parsing strategy because it was initially simpler than attempting to add more JSON endpoints, and we weren't quite sure how the extra JSON ones worked. We are hoping to fully switch over to JSON loading soon.
+
 ## Terminology
 
 ### Tiers
