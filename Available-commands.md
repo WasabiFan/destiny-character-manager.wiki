@@ -32,16 +32,19 @@ The source alias is the source to search. It can be any of the normal alias loca
 This command prints the items in a color-coded ASCII-art table.
 
 ## `reset` command
-** TODO **
+The reset command takes one parameter: the configuration value that you want to reset. Valid options are "marks" (your designated items) and "cookie" (the authentication cookie).
 
 ## `move-marks` command
-** TODO **
+The `move-marks` command is the most important command of the group. It is the one that actually initiates the move operation, to transfer all of your designated items to a different character. You use the command as follows, replacing `<target>` with the alias of the target character:
+```
+> move-marks <target>
+```
 
 ## `calc-glimmer` command
-** TODO **
+This command calculates the amount of stored Glimmer (the in-game currency) that you have, which can be stockpiled by keeping things like Silken Codicies and not turning them in to the Cryptarch. The `calc-glimmer` command takes one parameter, the alias for the place to search for Glimmer-filled items. It can be `vault` or one of your character aliases.
 
 ## `update-state` command
 Pulls new information from the server. We operate based on local state and update it when we send a request to the server, so **make sure to run this command if you manually move or equip items after starting the app**!
 
 ## Configuration
-See the [Configuration](configuration) page.
+See the [Usage](Usage) page.
