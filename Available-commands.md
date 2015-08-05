@@ -1,7 +1,7 @@
 ## General concepts
 
 ### Source/destination alias
-We use aliases to describe the various containers that items can be in: the vault and your characters. The vault is simple: it is always just called `vault`. The characters each have their own alias that can be configured to any string. If you followed the automatic character initialization, they will each be aliased using their class name: "Hunter", "Titan" or "Warlock". 
+We use aliases to describe the various containers that items can be in: the vault and your characters. The vault is simple: it is always just called `vault`. The characters each have their own alias that can be configured to any string. If you followed the automatic character initialization, they will each be aliased using their class name: "Hunter", "Titan" or "Warlock". If you have multiple of the same class, a suffix number will be added to some aliases to prevent conflicts. See the `list-characters` section below for more info on this.
 
 ### Filters
 See the wiki page on [Filters](filters) for more information.
@@ -20,7 +20,7 @@ The source alias describes the place where the items you are looking for reside 
 ## `unmark` command (aliased to `umark`)
 The opposite of the `mark` command. Takes only a single argument, the filter, and unmarks all currently marked items that fit the filter.
 
-## `list` command
+## `list-items` command (aliased to `list`)
 Prints a list of items that fit the given conditions with basic info about each. Basic syntax:
 
 ```
@@ -30,6 +30,9 @@ Prints a list of items that fit the given conditions with basic info about each.
 The source alias is the source to search. It can be any of the normal alias locations (characters or "vault"), or "marks" to list all marked items.
 
 This command prints the items in a color-coded ASCII-art table.
+
+## `list-characters` command (aliased to `list-chars`)
+Lists all characters that you have configured, along with their aliases and some basic metadata.
 
 ## `reset` command
 The reset command takes one parameter: the configuration value that you want to reset. Valid options are "marks" (your designated items) and "cookie" (the authentication cookie).
