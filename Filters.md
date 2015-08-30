@@ -14,6 +14,7 @@ Full Filter  | Alias 1       | Alias 2 | Alias 3
 `legs`       | `leg`
 `class`      |
 `vehicle`    | `v`
+`ship`       |
 `material`   | `materials`   | `mat`
 `consumable` | `consumables` | `con`
 
